@@ -86,7 +86,7 @@ Entries document traditional household practices across Cambodian provinces (inc
 - Ironing Clothes with a Charcoal Iron (អ៊ុតសម្លៀកបំពាក់ដោយធ្យុងធ្យូង) — Clothing Care, Kampong Speu; contributor: Grandma SAY NAI.
 - Photos / reference material: Sourced/referenced with permission and cultural context including `www.yosothor.org` (`UNSURE` of individual photo-by-photo credit lines where only contributor names were recorded).
   
-* **Catalogued Artifacts:** Documented from traditional community knowledge across Cambodian provinces (including Kampong Speu, Siem Reap, Svay Rieng, Kampong Cham, and Battambang), featuring contributions from local elders, traditional makers, and community members such as *Thy Chan*, *Sokha Chan*, *Don Dy*, *Ny Roth*, *Grandma Say Nai*, *Grandpa Ou Ly*, and *Orm Jinh*[cite: 1].
+* **Catalogued Artifacts:** Documented from traditional community knowledge across Cambodian provinces (including Kampong Speu, Siem Reap, Svay Rieng, Kampong Cham, and Battambang), featuring contributions from local elders, traditional makers, and community members such as *Thy Chan*, *Sokha Chan*, *Don Dy*, *Ny Roth*, *Grandma Say Nai*, *Grandpa Ou Ly*, and *Orm Jinh*.
 * **Photography:** Visual assets and artifact photos are credited to: www.yosothor.org,
 
 ---
